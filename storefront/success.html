@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Success | Minimal Organic Storefront</title>
+  <meta name="description" content="Thank you for your order! Your harvest products are being prepared.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-dot"></span> Minimal Organic
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="../admin/dashboard.html">Merchant Admin</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 1rem;">
+        <button id="theme-toggle-btn" class="nav-btn" aria-label="Toggle Dark Mode">
+          <!-- Populated by JS -->
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container fade-in">
+    <div class="success-card">
+      <div class="success-icon">✓</div>
+      <h1 class="success-title">Order Confirmed</h1>
+      <p class="success-message">
+        Thank you for supporting regenerative agriculture. Your small-batch cold-pressed products are being packed with care in Napa Valley.
+      </p>
+      
+      <div style="background-color: var(--sand-earth-light); border: 1px solid var(--sand-earth); border-radius: var(--border-radius-md); padding: 1.5rem; margin-bottom: 2.5rem;">
+        <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.055em; color: var(--muted-gray); display: block; margin-bottom: 0.25rem;">Order Number</span>
+        <strong id="order-id-display" style="font-size: 1.35rem; color: var(--olive-green-dark); font-family: var(--font-sans);">ORD-XXXX</strong>
+        <p style="font-size: 0.85rem; color: var(--muted-gray); margin-top: 0.5rem;">A receipt and package tracking details have been sent to your email.</p>
+      </div>
+
+      <div style="display: flex; gap: 1.5rem; justify-content: center;">
+        <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+        <a href="../admin/dashboard.html" class="btn btn-secondary">Admin Dashboard</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color: var(--white);">
+          <span class="logo-dot"></span> Minimal Organic
+        </a>
+        <p>Pure, farm-fresh cold-pressed products harvested sustainably, supporting solar-powered operations and regenerative agriculture.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop Catalog</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="../admin/dashboard.html">Merchant Portal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Customer Care</h4>
+        <ul class="footer-links">
+          <li><a href="../legal/terms.html">Terms & Conditions</a></li>
+          <li><a href="../legal/privacy.html">Privacy Policy</a></li>
+          <li><a href="../legal/refund.html">Refund Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">The Harvest Letter</h4>
+        <p style="color: var(--muted-gray); font-size: 0.9rem; margin-bottom: 1rem;">Subscribe to receive updates on harvest periods and small-batch pressings.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+          <input type="email" class="newsletter-input" placeholder="Your email address" required>
+          <button type="submit" class="newsletter-btn">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Minimal Organic. Cultivated with care.</p>
+      <p>Clean Soil. Pure Extraction. Glass Vessel.</p>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const orderId = urlParams.get('orderId') || `ORD-${Math.floor(1000 + Math.random() * 9000)}`;
+      document.getElementById('order-id-display').textContent = orderId;
+    });
+  </script>
+</body>
+</html>

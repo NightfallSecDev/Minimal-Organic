@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Organic | Farm-Fresh Cold-Pressed Storefront</title>
+  <meta name="description" content="Pure, farm-fresh cold-pressed oils, raw wildflower honey, and organic sun-dried fruits. Minimalist, sustainable, solar-powered extraction.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-dot"></span> Minimal Organic
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="../admin/dashboard.html">Merchant Admin</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 1rem;">
+        <button id="theme-toggle-btn" class="nav-btn" aria-label="Toggle Dark Mode">
+          <!-- Populated by JS -->
+        </button>
+        <button id="cart-toggle-btn" class="nav-btn" aria-label="Shopping Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container grid-2 align-center">
+      <div class="hero-content fade-in">
+        <span class="hero-subtitle uppercase-tracking slide-up stagger-1" style="display: block; opacity: 0; animation-fill-mode: forwards;">FIRST PRESSING • AUTUMN HARVEST</span>
+        <h1 class="hero-title text-5xl slide-up stagger-2" style="opacity: 0; animation-fill-mode: forwards;">Pure food. <br><span class="font-serif-italic">Nothing added,</span> <br>nothing removed.</h1>
+        <p class="hero-description slide-up stagger-3" style="opacity: 0; animation-fill-mode: forwards;">We press single-estate seeds, harvest raw mountain honey, and cure solar-dried fruits with zero compromises. Bottled purely in UV-filtering amber glass.</p>
+        <div style="display: flex; gap: 1.5rem; opacity: 0; animation-fill-mode: forwards;" class="slide-up stagger-4">
+          <a href="shop.html" class="btn btn-primary">Browse Autumn Harvest</a>
+          <a href="#about-philosophy" class="btn btn-secondary">Our Pressing Philosophy</a>
+        </div>
+      </div>
+      <div class="hero-image-container fade-in">
+        <div class="hero-img-wrap">
+          <img src="/images/cold_pressed_oil.png" alt="Featured cold-pressed olive oil bottle">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Product Rows Section -->
+  <section class="section-padding" style="background-color: var(--white);">
+    <div class="container">
+      <div class="section-title-area">
+        <span class="uppercase-tracking" style="color: var(--olive-green);">Minimalist Curation</span>
+        <h2 class="section-title text-4xl">Handpicked Raw Foods</h2>
+        <p class="section-subtitle-text">Every item is produced in small batches, from high-extraction cold presses to pure solar dehydration. Click to customize weights and order sizes.</p>
+      </div>
+      
+      <!-- Container for product rows populated dynamically by JS -->
+      <div id="featured-products-container">
+        <!-- JS inserts minimal product rows here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy / Process Section -->
+  <section id="about-philosophy" class="section-padding" style="border-top: 1px solid var(--sand-earth); border-bottom: 1px solid var(--sand-earth);">
+    <div class="container grid-2 align-center">
+      <div style="border-radius: var(--border-radius-lg); overflow: hidden; border: 1px solid var(--sand-earth); aspect-ratio: 1.1;">
+        <img src="/images/organic_honey.png" alt="Pure raw honey jar" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div>
+        <span class="uppercase-tracking" style="color: var(--olive-green); margin-bottom: 1rem; display: block;">Sustainable Extraction</span>
+        <h2 class="text-4xl" style="margin-bottom: 1.5rem; line-height: 1.2;">Pressed by gravity, <br><span class="font-serif-italic">powered by solar sun.</span></h2>
+        <p style="color: var(--muted-gray); margin-bottom: 1.5rem; font-size: 1.05rem;">We believe in minimal interference. Our olive oil is extracted purely via gentle mechanical force below 25°C. No solvents, no filters, and no chemical refinements. Our honey is spun by hand without heating, ensuring all native enzymes and wild pollens remain intact.</p>
+        
+        <ul style="list-style: none; margin-bottom: 2.5rem;">
+          <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; font-size: 0.95rem; font-weight: 500;">
+            <span style="color: var(--olive-green); font-size: 1.25rem;">✔</span> Cold extraction below 25°C for maximum nutrient retention.
+          </li>
+          <li style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; font-size: 0.95rem; font-weight: 500;">
+            <span style="color: var(--olive-green); font-size: 1.25rem;">✔</span> Small-batch jars labeled by hand showing extraction date.
+          </li>
+          <li style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.95rem; font-weight: 500;">
+            <span style="color: var(--olive-green); font-size: 1.25rem;">✔</span> circular refill program: return empty glass for credit.
+          </li>
+        </ul>
+        
+        <a href="shop.html" class="btn btn-primary">Enter Shop Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Harvest Cycle Section -->
+  <section class="section-padding" style="background-color: var(--sand-earth-light); border-bottom: 1px solid var(--sand-earth);">
+    <div class="container">
+      <div class="section-title-area" style="text-align: center; margin-bottom: 4rem;">
+        <span class="uppercase-tracking" style="color: var(--olive-green);">Seasonal Lifecycle</span>
+        <h2 class="section-title text-4xl">The Harvest Calendar</h2>
+        <p class="section-subtitle-text" style="margin-left: auto; margin-right: auto;">Our products are dictated by the rhythm of nature. We only bottle what is fresh and currently in season.</p>
+      </div>
+
+      <div class="grid-4" style="gap: 2rem;">
+        <div class="product-card" style="padding: 2.5rem 2rem; background-color: var(--white); border-radius: var(--border-radius-md); display: flex; flex-direction: column; justify-content: space-between; min-height: 280px; box-shadow: var(--shadow-subtle);">
+          <div>
+            <span style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--olive-green); display: block; margin-bottom: 1rem;">01</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.75rem;">Meadow Bloom</h3>
+            <p style="color: var(--muted-gray); font-size: 0.9rem; line-height: 1.6;">Spring bees collect wild nectar across certified pesticide-free reserve fields in the valley.</p>
+          </div>
+          <span class="uppercase-tracking" style="font-size: 0.75rem; color: var(--olive-green); margin-top: 1.5rem; font-weight: 600;">April - June</span>
+        </div>
+
+        <div class="product-card" style="padding: 2.5rem 2rem; background-color: var(--white); border-radius: var(--border-radius-md); display: flex; flex-direction: column; justify-content: space-between; min-height: 280px; box-shadow: var(--shadow-subtle);">
+          <div>
+            <span style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--olive-green); display: block; margin-bottom: 1rem;">02</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.75rem;">First Pressing</h3>
+            <p style="color: var(--muted-gray); font-size: 0.9rem; line-height: 1.6;">Olives are hand-picked at peak maturity and crushed using modern cold mechanical extractors within 4 hours.</p>
+          </div>
+          <span class="uppercase-tracking" style="font-size: 0.75rem; color: var(--olive-green); margin-top: 1.5rem; font-weight: 600;">September - October</span>
+        </div>
+
+        <div class="product-card" style="padding: 2.5rem 2rem; background-color: var(--white); border-radius: var(--border-radius-md); display: flex; flex-direction: column; justify-content: space-between; min-height: 280px; box-shadow: var(--shadow-subtle);">
+          <div>
+            <span style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--olive-green); display: block; margin-bottom: 1rem;">03</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.75rem;">Honey Spinning</h3>
+            <p style="color: var(--muted-gray); font-size: 0.9rem; line-height: 1.6;">Hive combs are gently spun by hand without heating to protect enzyme profiles and active natural pollens.</p>
+          </div>
+          <span class="uppercase-tracking" style="font-size: 0.75rem; color: var(--olive-green); margin-top: 1.5rem; font-weight: 600;">November</span>
+        </div>
+
+        <div class="product-card" style="padding: 2.5rem 2rem; background-color: var(--white); border-radius: var(--border-radius-md); display: flex; flex-direction: column; justify-content: space-between; min-height: 280px; box-shadow: var(--shadow-subtle);">
+          <div>
+            <span style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--olive-green); display: block; margin-bottom: 1rem;">04</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: 0.75rem;">Solar Curing</h3>
+            <p style="color: var(--muted-gray); font-size: 0.9rem; line-height: 1.6;">Fresh apricots, raisins, and walnuts are cured under zero-emission solar drying trays to lock in natural sugars.</p>
+          </div>
+          <span class="uppercase-tracking" style="font-size: 0.75rem; color: var(--olive-green); margin-top: 1.5rem; font-weight: 600;">December - January</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Journal Section -->
+  <section class="section-padding" style="background-color: var(--white);">
+    <div class="container">
+      <div class="section-title-area" style="text-align: center; margin-bottom: 4rem;">
+        <span class="uppercase-tracking" style="color: var(--olive-green);">Verified Stories</span>
+        <h2 class="section-title text-4xl">The Customer Journal</h2>
+        <p class="section-subtitle-text" style="margin-left: auto; margin-right: auto;">What our patrons say about the purity and flavor of our small-batch pressings.</p>
+      </div>
+
+      <div class="grid-3" style="gap: 2rem;">
+        <div style="border-left: 2px solid var(--sand-earth); padding-left: 1.5rem;">
+          <div style="color: var(--olive-green); font-size: 1.25rem; margin-bottom: 0.75rem;">★★★★★</div>
+          <p style="font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; color: var(--charcoal); margin-bottom: 1rem; line-height: 1.6;">"The cold-pressed olive oil has an incredibly vibrant, peppery finish. You can immediately tell it hasn't been chemically refined. Absolutely delicious."</p>
+          <span style="font-size: 0.85rem; color: var(--muted-gray); font-weight: 500;" class="uppercase-tracking">— Clara H., Napa Valley</span>
+        </div>
+
+        <div style="border-left: 2px solid var(--sand-earth); padding-left: 1.5rem;">
+          <div style="color: var(--olive-green); font-size: 1.25rem; margin-bottom: 0.75rem;">★★★★★</div>
+          <p style="font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; color: var(--charcoal); margin-bottom: 1rem; line-height: 1.6;">"I've replaced refined table sugars with their wildflower honey. The enzyme profiles make such a difference, and the packaging is gorgeous."</p>
+          <span style="font-size: 0.85rem; color: var(--muted-gray); font-weight: 500;" class="uppercase-tracking">— Julian M., San Francisco</span>
+        </div>
+
+        <div style="border-left: 2px solid var(--sand-earth); padding-left: 1.5rem;">
+          <div style="color: var(--olive-green); font-size: 1.25rem; margin-bottom: 0.75rem;">★★★★★</div>
+          <p style="font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; color: var(--charcoal); margin-bottom: 1rem; line-height: 1.6;">"The sun-dried apricots are a revelation. Zero preservatives, chewy, and naturally sweet. My children love them. We will definitely subscribe."</p>
+          <span style="font-size: 0.85rem; color: var(--muted-gray); font-weight: 500;" class="uppercase-tracking">— Eleanor R., Seattle</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-drawer-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">Shopping Cart</h3>
+      <button class="cart-drawer-close" id="close-cart-btn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-drawer-items">
+      <!-- Populated by JS -->
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span class="cart-total-price-text">$0.00</span>
+      </div>
+      <p style="font-size: 0.8rem; color: var(--muted-gray); margin-bottom: 1.5rem;">Shipping calculated at checkout. Free shipping on orders over $40.00.</p>
+      <a href="checkout.html" class="btn btn-primary btn-checkout">Proceed To Checkout</a>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color: var(--white);">
+          <span class="logo-dot"></span> Minimal Organic
+        </a>
+        <p>Pure, farm-fresh cold-pressed products harvested sustainably, supporting solar-powered operations and regenerative agriculture.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop Catalog</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="../admin/dashboard.html">Merchant Portal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Customer Care</h4>
+        <ul class="footer-links">
+          <li><a href="../legal/terms.html">Terms & Conditions</a></li>
+          <li><a href="../legal/privacy.html">Privacy Policy</a></li>
+          <li><a href="../legal/refund.html">Refund Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">The Harvest Letter</h4>
+        <p style="color: var(--muted-gray); font-size: 0.9rem; margin-bottom: 1rem;">Subscribe to receive updates on harvest periods and small-batch pressings.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+          <input type="email" class="newsletter-input" placeholder="Your email address" required>
+          <button type="submit" class="newsletter-btn">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Minimal Organic. Cultivated with care.</p>
+      <p>Clean Soil. Pure Extraction. Glass Vessel.</p>
+    </div>
+  </footer>
+
+  <!-- App Logic -->
+  <script src="../js/app.js"></script>
+</body>
+</html>

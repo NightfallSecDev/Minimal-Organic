@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Products | Minimal Organic Admin</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div class="admin-layout">
+    
+    <!-- Admin Sidebar -->
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar-logo">
+        <span class="logo-dot"></span> Organic Admin
+      </div>
+      <ul class="admin-sidebar-menu">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li style="margin-top: 4rem;"><a href="../storefront/index.html" style="border-top: 1px solid rgba(255,255,255,0.1); border-radius: 0; padding-top: 1.5rem;">← View Store</a></li>
+      </ul>
+    </aside>
+
+    <!-- Admin Main Body -->
+    <main class="admin-main fade-in">
+      <div class="admin-header">
+        <div>
+          <span class="uppercase-tracking" style="color: var(--olive-green); font-weight: bold;">Inventory Control</span>
+          <h1 class="text-3xl" style="font-family: var(--font-serif); margin-top: 0.25rem;">Product Management</h1>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1.5rem;">
+          <button id="theme-toggle-btn" class="nav-btn" aria-label="Toggle Dark Mode" style="border: 1px solid var(--sand-earth-dark); padding: 6px; border-radius: 50%; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;">
+            <!-- Populated by JS -->
+          </button>
+          <button id="btn-add-product" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.8rem; border-radius: var(--border-radius-sm);">
+            + Add New Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Products Grid Card -->
+      <div class="admin-table-container">
+        <div class="admin-table-header">
+          <h3 style="font-family: var(--font-serif); font-size: 1.25rem;">Active Store Catalog</h3>
+        </div>
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Image</th>
+              <th>Product Name</th>
+              <th>Category</th>
+              <th>Sizes & Prices</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-products-body">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Interactive Add Product Modal -->
+  <div class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 style="font-family: var(--font-serif); font-size: 1.25rem;">Add New Product</h3>
+        <button class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="add-product-form">
+        <div class="form-group">
+          <label for="prod-name" class="form-label">Product Name</label>
+          <input type="text" id="prod-name" class="form-control" required placeholder="Organic Extra Virgin Coconut Oil">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prod-category" class="form-label">Category</label>
+            <select id="prod-category" class="form-control" style="height: 44px; padding: 0.5rem 1rem;">
+              <option value="oils">Oils</option>
+              <option value="honey">Honey</option>
+              <option value="foods">Health Foods</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="prod-img" class="form-label">Image Path</label>
+            <input type="text" id="prod-img" class="form-control" placeholder="/images/cold_pressed_oil.png" value="/images/cold_pressed_oil.png">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="prod-desc" class="form-label">Product Description</label>
+          <textarea id="prod-desc" class="form-control" required rows="3" placeholder="Farm-fresh, cold-pressed raw coconut oil..."></textarea>
+        </div>
+        
+        <h4 class="form-label" style="margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--sand-earth-light); padding-bottom: 0.25rem;">Pricing Weights</h4>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prod-price-250" class="form-label">250g Price ($)</label>
+            <input type="number" step="0.01" id="prod-price-250" class="form-control" required placeholder="10.00">
+          </div>
+          <div class="form-group">
+            <label for="prod-price-500" class="form-label">500g Price ($)</label>
+            <input type="number" step="0.01" id="prod-price-500" class="form-control" required placeholder="18.00">
+          </div>
+          <div class="form-group">
+            <label for="prod-price-1kg" class="form-label">1kg Price ($)</label>
+            <input type="number" step="0.01" id="prod-price-1kg" class="form-control" required placeholder="32.00">
+          </div>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem; border-radius: var(--border-radius-sm);">
+          Save & Publish
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+
+  <!-- Script -->
+  <script src="../js/app.js"></script>
+</body>
+</html>

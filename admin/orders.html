@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Orders | Minimal Organic Admin</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div class="admin-layout">
+    
+    <!-- Admin Sidebar -->
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar-logo">
+        <span class="logo-dot"></span> Organic Admin
+      </div>
+      <ul class="admin-sidebar-menu">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="orders.html" class="active">Orders</a></li>
+        <li style="margin-top: 4rem;"><a href="../storefront/index.html" style="border-top: 1px solid rgba(255,255,255,0.1); border-radius: 0; padding-top: 1.5rem;">← View Store</a></li>
+      </ul>
+    </aside>
+
+    <!-- Admin Main Body -->
+    <main class="admin-main fade-in">
+      <div class="admin-header">
+        <div>
+          <span class="uppercase-tracking" style="color: var(--olive-green); font-weight: bold;">Fulfillment Portal</span>
+          <h1 class="text-3xl" style="font-family: var(--font-serif); margin-top: 0.25rem;">Order Management</h1>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1.5rem;">
+          <button id="theme-toggle-btn" class="nav-btn" aria-label="Toggle Dark Mode" style="border: 1px solid var(--sand-earth-dark); padding: 6px; border-radius: 50%; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;">
+            <!-- Populated by JS -->
+          </button>
+        </div>
+      </div>
+
+      <!-- Orders Table Card -->
+      <div class="admin-table-container">
+        <div class="admin-table-header">
+          <h3 style="font-family: var(--font-serif); font-size: 1.25rem;">All Store Orders</h3>
+        </div>
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Customer</th>
+              <th>Purchased Items</th>
+              <th>Total Paid</th>
+              <th>Fulfillment Status</th>
+            </tr>
+          </thead>
+          <tbody id="admin-orders-body">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+
+  <!-- Script -->
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Harvest Story | Minimal Organic Storefront</title>
+  <meta name="description" content="Learn about our single estate organic practices, solar-powered facilities, and low-temperature extraction standards.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-dot"></span> Minimal Organic
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="../admin/dashboard.html">Merchant Admin</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 1rem;">
+        <button id="theme-toggle-btn" class="nav-btn" aria-label="Toggle Dark Mode">
+          <!-- Populated by JS -->
+        </button>
+        <button id="cart-toggle-btn" class="nav-btn" aria-label="Shopping Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section-padding">
+    <div class="section-title-area fade-in" style="max-width: 800px; margin-left: auto; margin-right: auto; text-align: center;">
+      <span class="uppercase-tracking" style="display: block; color: var(--olive-green); margin-bottom: 0.5rem;">Our Roots</span>
+      <h1 class="section-title text-4xl">Honoring the Land, Refining Nothing</h1>
+      <p class="section-subtitle-text">We believe that nature needs no assistance. Our cold-pressed oils, raw wildflower honey, and solar-cured dried fruits are simply bottled reflections of Napa Valley's natural cycles.</p>
+    </div>
+
+    <!-- Brand Quote Panel -->
+    <div class="fade-in" style="background-color: var(--sand-earth-light); border: 1px solid var(--sand-earth); border-radius: var(--border-radius-md); padding: 3rem 2rem; text-align: center; margin: 3rem 0; position: relative;">
+      <span style="font-size: 5rem; font-family: var(--font-serif); color: var(--olive-green); position: absolute; top: -1rem; left: 2rem; opacity: 0.2; pointer-events: none;">“</span>
+      <p style="font-family: var(--font-serif); font-size: 1.5rem; font-style: italic; color: var(--charcoal); max-width: 700px; margin: 0 auto; line-height: 1.6;">
+        "By avoiding heat treatments, synthetic stabilizers, and plastics, we allow the active enzymes and pure textures of organic harvests to remain complete."
+      </p>
+      <span style="font-size: 1rem; color: var(--muted-gray); display: block; margin-top: 1.5rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;">— Master Presser, Elena Mercer</span>
+    </div>
+
+    <!-- Editorial Story Columns -->
+    <div class="grid-2 fade-in" style="gap: 4rem; align-items: center; margin-bottom: 5rem;">
+      <div>
+        <h2 style="font-family: var(--font-serif); font-size: 2rem; color: var(--charcoal); margin-bottom: 1.5rem;">Soil-Centric Farming</h2>
+        <p style="color: var(--muted-gray); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.5rem;">
+          Our agricultural processes follow strict regenerative guidelines. By cultivating diverse cover crops, protecting wildflower pathways, and refusing chemical pesticide inputs, we produce clean harvests that protect native wildlife.
+        </p>
+        <p style="color: var(--muted-gray); font-size: 0.95rem; line-height: 1.8;">
+          All operations inside our press houses are powered by an off-grid solar-thermal array. Energy collected from California sunrays handles the warm-water sanitation and natural convective dry tunnels, keeping our processing carbon neutral.
+        </p>
+      </div>
+      <div>
+        <div class="product-card-image" style="border-radius: var(--border-radius-md); overflow: hidden; border: 1px solid var(--sand-earth);">
+          <img src="/images/cold_pressed_oil.png" alt="Pure Oil Extraction" style="width: 100%; height: 350px; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+
+    <!-- Production Steps Timeline Grid -->
+    <h2 style="font-family: var(--font-serif); font-size: 2rem; color: var(--charcoal); text-align: center; margin-bottom: 3rem;" class="fade-in">Our Sourcing Pillars</h2>
+    <div class="grid-3 fade-in" style="gap: 2rem; margin-bottom: 4rem;">
+      <div style="background-color: var(--white); border: 1px solid var(--sand-earth); border-radius: var(--border-radius-sm); padding: 2rem; position: relative;">
+        <span style="font-size: 3rem; font-family: var(--font-serif); color: var(--sand-earth-dark); font-weight: bold; line-height: 1; display: block; margin-bottom: 1rem;">01</span>
+        <h3 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--charcoal); margin-bottom: 0.75rem;">Gentle Hand Harvesting</h3>
+        <p style="color: var(--muted-gray); font-size: 0.85rem; line-height: 1.6;">Olives, wildflowers, and grapes are gathered by hand at peak maturities, preventing skin bruising and starting extraction operations within four hours.</p>
+      </div>
+      <div style="background-color: var(--white); border: 1px solid var(--sand-earth); border-radius: var(--border-radius-sm); padding: 2rem; position: relative;">
+        <span style="font-size: 3rem; font-family: var(--font-serif); color: var(--sand-earth-dark); font-weight: bold; line-height: 1; display: block; margin-bottom: 1rem;">02</span>
+        <h3 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--charcoal); margin-bottom: 0.75rem;">Cold Mechanical Pressing</h3>
+        <p style="color: var(--muted-gray); font-size: 0.85rem; line-height: 1.6;">Oil extraction is kept under 25°C. No chemical extraction solvents, clarifying agents, or synthetic stabilizers are added during processing.</p>
+      </div>
+      <div style="background-color: var(--white); border: 1px solid var(--sand-earth); border-radius: var(--border-radius-sm); padding: 2rem; position: relative;">
+        <span style="font-size: 3rem; font-family: var(--font-serif); color: var(--sand-earth-dark); font-weight: bold; line-height: 1; display: block; margin-bottom: 1rem;">03</span>
+        <h3 style="font-family: var(--font-serif); font-size: 1.25rem; color: var(--charcoal); margin-bottom: 0.75rem;">Amber Glass Protection</h3>
+        <p style="color: var(--muted-gray); font-size: 0.85rem; line-height: 1.6;">All finished bottles are packed into protective dark amber glass vessels, shielding critical antioxidants from photo-oxidation.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="cart-drawer-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">Shopping Cart</h3>
+      <button class="cart-drawer-close" id="close-cart-btn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-drawer-items">
+      <!-- Populated by JS -->
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span class="cart-total-price-text">$0.00</span>
+      </div>
+      <p style="font-size: 0.8rem; color: var(--muted-gray); margin-bottom: 1.5rem;">Shipping calculated at checkout. Free shipping on orders over $40.00.</p>
+      <a href="checkout.html" class="btn btn-primary" style="display: block; text-align: center; padding: 1rem; border-radius: var(--border-radius-sm);">Proceed to Secure Checkout</a>
+    </div>
+  </div>
+
+  <!-- Global Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color: var(--white);">
+          <span class="logo-dot"></span> Minimal Organic
+        </a>
+        <p>Pure, farm-fresh cold-pressed products harvested sustainably, supporting solar-powered operations and regenerative agriculture.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop Catalog</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="../admin/dashboard.html">Merchant Portal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Customer Care</h4>
+        <ul class="footer-links">
+          <li><a href="../legal/terms.html">Terms & Conditions</a></li>
+          <li><a href="../legal/privacy.html">Privacy Policy</a></li>
+          <li><a href="../legal/refund.html">Refund Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">The Harvest Letter</h4>
+        <p style="color: var(--muted-gray); font-size: 0.9rem; margin-bottom: 1rem;">Subscribe to receive updates on harvest periods and small-batch pressings.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+          <input type="email" class="newsletter-input" placeholder="Your email address" required>
+          <button type="submit" class="newsletter-btn">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Minimal Organic. Cultivated with care.</p>
+      <p>Clean Soil. Pure Extraction. Glass Vessel.</p>
+    </div>
+  </footer>
+
+  <!-- App Logic -->
+  <script src="../js/app.js"></script>
+</body>
+</html>
